@@ -1,0 +1,8 @@
+{
+  "name": "Kabbupedia",
+  "description": "Kabbupedia is the free encyclopedia of the Trips series and the Kabbuist world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
